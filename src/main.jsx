@@ -1,0 +1,23 @@
+import React,{useEffect,useState} from 'react';
+import {createRoot} from 'react-dom/client';
+import {BrowserRouter,Routes,Route,useLocation,Navigate} from 'react-router-dom';
+import {MotionConfig,motion,useReducedMotion} from 'framer-motion';
+import gsap from 'gsap';
+import {ScrollTrigger} from 'gsap/ScrollTrigger';
+import Lenis from 'lenis';
+import {Language} from './context';
+import {Header,Footer} from './components';
+import {pages,objects,galleries} from './data';
+import StudioPage from './pages/StudioPage';
+import Home from './pages/Home';
+import ExplorePage from './pages/ExplorePage';
+import {ObjectPage,GalleryPage,SearchPage,NotFound} from './pages/DetailPages';
+import './style.css';
+import './cinematic.css';
+gsap.registerPlugin(ScrollTrigger);
+function App(){const [lang,setLanguage]=useState(()=>{try{return localStorage.getItem('museum-language')==='hi'?'hi':'en'}catch{return 'en'}});const location=useLocation(),reduced=useReducedMotion();const setLang=l=>{setLanguage(l);try{localStorage.setItem('museum-language',l)}catch{}};const t=(en,hi)=>lang==='hi'?hi:en;
+useEffect(()=>{document.documentElement.lang=lang;const route=location.pathname.split('/')[1];const item=location.pathname.startsWith('/collections/')?objects.find(o=>o.id===location.pathname.split('/')[2]):location.pathname.startsWith('/galleries/')?galleries.find(g=>g.id===location.pathname.split('/')[2]):pages[route];document.title=`${item?.title[lang]||t('The past is present.','अतीत यहाँ जीवित है।')} | Bihar Museum`;document.querySelector('meta[name="description"]').content=item?.lead?.[lang]||item?.body?.[lang]||t('Explore Bihar through art, archaeology, living traditions and extraordinary stories.','कला, पुरातत्व, जीवित परंपराओं और कथाओं से बिहार को जानें।')},[location,lang]);
+useEffect(()=>{if(reduced)return;const lenis=new Lenis({duration:1,anchors:true});lenis.on('scroll',ScrollTrigger.update);const tick=time=>lenis.raf(time*1000);gsap.ticker.add(tick);return()=>{gsap.ticker.remove(tick);lenis.destroy()}},[reduced]);
+useEffect(()=>{window.scrollTo(0,0);let context;const timer=setTimeout(()=>{context=gsap.context(()=>{if(!reduced){gsap.utils.toArray('.reveal').forEach(el=>gsap.from(el,{y:35,opacity:0,duration:.8,ease:'power2.out',scrollTrigger:{trigger:el,start:'top 94%',once:true}}));if(document.querySelector('.hero-photo'))gsap.to('.hero-photo',{yPercent:7,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:true}})}});ScrollTrigger.refresh();if(location.key!=='default'&&location.pathname!=='/search'){const heading=document.querySelector('main h1');if(heading){heading.tabIndex=-1;heading.focus({preventScroll:true})}}},40);return()=>{clearTimeout(timer);context?.revert()}},[location.pathname,reduced]);
+return <Language.Provider value={{lang,setLang,t}}><MotionConfig reducedMotion="user"><a href="#main" className="skip-link">{t('Skip to content','मुख्य सामग्री पर जाएँ')}</a><Header/><motion.div key={location.pathname} initial={reduced?false:{opacity:.3}} animate={{opacity:1}} transition={{duration:.3}}><Routes><Route path="/" element={<Home/>}/>{Object.keys(pages).filter(id=>id!=='search').map(id=><Route key={id} path={`/${id}`} element={<ExplorePage id={id}/>}/>)}<Route path="/studio" element={<StudioPage/>}/><Route path="/search" element={<SearchPage/>}/><Route path="/galleries/:id" element={<GalleryPage/>}/><Route path="/collections/:id" element={<ObjectPage/>}/><Route path="/yakshi" element={<Navigate to="/collections/yakshi" replace/>}/><Route path="/gallery-a" element={<Navigate to="/galleries/gallery-a" replace/>}/><Route path="*" element={<NotFound/>}/></Routes></motion.div><Footer/></MotionConfig></Language.Provider>}
+createRoot(document.getElementById('root')).render(<BrowserRouter><App/></BrowserRouter>);
