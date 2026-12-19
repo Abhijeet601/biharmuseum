@@ -1,4 +1,4 @@
-﻿# Bihar Museum - The past is present
+# Bihar Museum — A Living Civilisation
 
 An independent, bilingual digital heritage concept built in React + Vite. It is not an official museum service.
 
@@ -13,7 +13,7 @@ SPA hosting must rewrite non-asset requests to `index.html` so direct page URLs 
 
 ## Implemented
 
-42 routable views: home, 26 editorial and utility pages, infographic studio, 10 gallery details and four collection stories. The collection includes one individual object and three explicitly labelled collection group studies.
+The illustrated homepage, bilingual editorial and utility pages, infographic studio, editorial workspace, 10 gallery details and four collection stories. The collection includes one individual object and three explicitly labelled collection group studies.
 
 - Sticky mega menu, mobile menu, site search, breadcrumbs, related pages and complete footer
 - English/Hindi content and persistent language preference
@@ -59,15 +59,42 @@ Source links are visible in the editorial pages. Museum photographs are stored l
 
 Browser checks cover desktop/mobile routes, Hindi headings and overflow, search, filters, zoom, gallery routes, map controls, photo selection, quizzes, visit planning, the 3D teaching scene and automated WCAG A/AA checks on representative pages. Automated checks do not replace a human accessibility or museum scholarship review.
 
-## Optional future content API
+## Reference redesign and CMS foundation
 
-The frontend intentionally uses bundled editorial data. It does not depend on the API or claim a live PostgreSQL integration.
+The new homepage follows the supplied illustration reference: ivory/terracotta design system, Buddha and ruins artwork, geographic Bihar SVG, five heritage highlights and illustrated timeline. Extended bilingual pages cover heritage sites, cultural traditions, collection categories, visitor information and institutional topics. The atlas includes six sites. Audio guides offer device-generated English/Hindi narration with transcripts.
 
-1. Create a Python virtual environment and `pip install -r backend/requirements.txt`.
-2. Set `DATABASE_URL` to a PostgreSQL URL such as `postgresql+psycopg://USER:PASSWORD@HOST:5432/museum` using your own credentials.
-3. Run `node scripts/export-content.mjs` to create draft records.
-4. Run `python -m backend.seed` to create the content table and import drafts.
-5. After curatorial approval, publish approved records in the database. All seeds are unpublished by default.
-6. Run `python -m uvicorn backend.app:app --reload` and inspect `/docs`.
+### Configure editorial management
 
-Read-only endpoints: `/api/health`, `/api/content?locale=hi&kind=page&q=...`, `/api/content/{slug}`. No database configuration returns 503 for content requests. Local tests use SQLite to exercise publication, translation, search and validation logic. A real PostgreSQL service was not available for integration testing. Add migrations, a separately authenticated publishing workflow and indexed PostgreSQL search before production use. Do not expose database credentials to the Vite frontend.
+The bundled frontend works without the API. `/admin` provides role-based sign-in, bilingual editing, structured JSON fields, drafts, administrator publishing and revision history.
+
+1. Install Python dependencies: `pip install -r backend/requirements.txt`.
+2. Configure a server-only PostgreSQL `DATABASE_URL`.
+3. Set different `MUSEUM_ADMIN_PASSWORD` and `MUSEUM_EDITOR_PASSWORD` secrets, each at least 24 characters. No default credentials exist.
+4. Run `npm run content:export`, then `python -m backend.seed`. All imported records are drafts; existing records are preserved.
+5. Start `python -m uvicorn backend.app:app --host 127.0.0.1 --port 8000`. Vite proxies `/api` to that service.
+6. Production needs an HTTPS same-origin reverse proxy. Session cookies are Secure, HttpOnly and SameSite Strict. For local HTTP only, set `MUSEUM_INSECURE_LOCAL_COOKIE=1`.
+7. Set `VITE_CONTENT_API=1` and restart/rebuild Vite to load published page/visitor records into frontend routes. Reload after publication. Other content types can be managed and exposed through the catalogue API; their collection-specific frontend integration remains a foundation.
+
+Public endpoints: `/api/health`, `/api/catalogue`, localized `/api/content` and `/api/content/{slug}`. Admin endpoints under `/api/admin`: `/login`, `/session`, `/logout`, `/content`, `/revisions/{slug}`. Writes require a same-origin header. Sessions expire after eight hours. Server permissions protect publication; revision checks reject stale edits.
+
+Validated using SQLite, FastAPI TestClient and a real browser: login, role permissions, draft saving, revision history and logout. A live PostgreSQL service was not available. Institutional deployment still needs database migrations/backups, named accounts or SSO, shared rate limiting, monitoring and operational configuration. The current login rate limit is per process. Never expose server secrets through Vite environment variables.
+
+### Verification
+
+- `npm run build`
+- `python -m unittest backend.test_api backend.test_editorial`
+- Start Vite or preview on port 4173, then `npm test`; set `MUSEUM_TEST_URL` to override.
+- `node scripts/check-heritage.mjs` captures desktop/mobile pages after scrolling through lazy-loaded imagery.
+- `scripts/check-editorial.mjs` uses `MUSEUM_BROWSER_TEST_PASSWORD` and creates a test draft. Use only with a local test database.
+
+The original cinematic tests describe the former video homepage. Heritage tests validate the new illustrated experience, bilingual navigation, atlas controls, desktop/mobile route layouts and representative WCAG A/AA checks.
+
+### Asset provenance
+
+The built-in imagegen tool generated `public/images/heritage-illustration.webp` and `public/images/timeline-vignettes.webp`. Prompt summary: antique watercolor/engraved motifs on warm ivory; sandstone Buddha, Nalanda-inspired ruins and sage river landscape; five interpretative vignettes of ruins, stupa, ruler and Buddha sculpture forms. No UI, lettering or website screenshots. They are labelled artistic interpretations, not authenticated portraits or museum photographs. The original hero PNG is retained alongside the optimized WebP.
+
+`public/bihar-boundary.geojson` is from datta07/INDIAN-SHAPEFILES, `STATES/BIHAR/BIHAR_STATE.geojson`, with MIT licence retained in `public/bihar-boundary-LICENSE.txt`. Coordinates are rounded to four decimals; D3 ring orientation is normalized. This is a modern boundary, with approximate river/site coordinates, not an ancient empire map.
+
+Visitor information and recent archive programme references were checked against the official museum site on 20 December 2026. Bodh Gaya source: https://whc.unesco.org/en/list/1056/.
+
+The site uses real components, SVG, CSS and separate illustration assets. Museum content review, photography permissions, human accessibility review and production infrastructure remain necessary. No surveyed floor plan, artefact scans, ticket processor or email provider was supplied; educational experiences and official service links are used where appropriate.

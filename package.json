@@ -7,7 +7,7 @@
     "dev": "vite --host 0.0.0.0",
     "build": "vite build",
     "preview": "vite preview --host 0.0.0.0",
-    "test": "playwright test",
+    "test": "playwright test tests/museum.spec.js tests/accessibility.spec.js tests/heritage.spec.js tests/hero-video.spec.js",
     "content:export": "node scripts/export-content.mjs"
   },
   "dependencies": {

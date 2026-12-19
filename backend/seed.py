@@ -11,7 +11,8 @@ def main():
     records = json.loads(Path(__file__).with_name('seed.json').read_text(encoding='utf-8'))
     with Session(engine) as session:
         for record in records:
-            session.merge(Content(**record))
+            if session.get(Content, record['slug']) is None:
+                session.add(Content(**record))
         session.commit()
     print(f'Imported {len(records)} editorial records. Review before publication.')
 
