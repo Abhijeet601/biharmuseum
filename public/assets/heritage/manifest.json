@@ -1,0 +1,215 @@
+{
+  "collection": "The Living Heritage Frame",
+  "description": "Original contemporary vector ornamentation informed by Indian manuscript, lotus, botanical and cartographic visual vocabulary. These assets do not claim to reproduce identified historical artefacts or attributed Mithila paintings.",
+  "license": "CC0-1.0",
+  "external_sources": [],
+  "assets": [
+    {
+      "path": "corners/mandala-top-left.svg",
+      "title": "Lotus and manuscript inspired radial corner ornament",
+      "source": "Original project-authored SVG decorative interpretation",
+      "license": "CC0-1.0",
+      "historical_status": "Contemporary decorative artwork; not an archaeological facsimile or attributed traditional artwork"
+    },
+    {
+      "path": "motifs/ashokan-wheel.svg",
+      "title": "Twenty-four spoke engraved wheel watermark",
+      "source": "Original project-authored SVG decorative interpretation",
+      "license": "CC0-1.0",
+      "historical_status": "Contemporary decorative artwork; not an archaeological facsimile or attributed traditional artwork"
+    },
+    {
+      "path": "botanical/golden-leaves.svg",
+      "title": "Organic golden manuscript foliage with flowers",
+      "source": "Original project-authored SVG decorative interpretation",
+      "license": "CC0-1.0",
+      "historical_status": "Contemporary decorative artwork; not an archaeological facsimile or attributed traditional artwork"
+    },
+    {
+      "path": "botanical/heritage-branches.svg",
+      "title": "Fine golden botanical branch for section edges",
+      "source": "Original project-authored SVG decorative interpretation",
+      "license": "CC0-1.0",
+      "historical_status": "Contemporary decorative artwork; not an archaeological facsimile or attributed traditional artwork"
+    },
+    {
+      "path": "corners/gold-corner-right.svg",
+      "title": "Golden botanical and lotus corner ornament",
+      "source": "Original project-authored SVG decorative interpretation",
+      "license": "CC0-1.0",
+      "historical_status": "Contemporary decorative artwork; not an archaeological facsimile or attributed traditional artwork"
+    },
+    {
+      "path": "corners/lotus-corner.svg",
+      "title": "Lotus petals and jewellery-like corner lines",
+      "source": "Original project-authored SVG decorative interpretation",
+      "license": "CC0-1.0",
+      "historical_status": "Contemporary decorative artwork; not an archaeological facsimile or attributed traditional artwork"
+    },
+    {
+      "path": "motifs/lotus-motif.svg",
+      "title": "Fine lotus motif",
+      "source": "Original project-authored SVG decorative interpretation",
+      "license": "CC0-1.0",
+      "historical_status": "Contemporary decorative artwork; not an archaeological facsimile or attributed traditional artwork"
+    },
+    {
+      "path": "dividers/lotus-divider.svg",
+      "title": "Lotus manuscript chapter divider",
+      "source": "Original project-authored SVG decorative interpretation",
+      "license": "CC0-1.0",
+      "historical_status": "Contemporary decorative artwork; not an archaeological facsimile or attributed traditional artwork"
+    },
+    {
+      "path": "dividers/manuscript-divider.svg",
+      "title": "Interlaced manuscript divider",
+      "source": "Original project-authored SVG decorative interpretation",
+      "license": "CC0-1.0",
+      "historical_status": "Contemporary decorative artwork; not an archaeological facsimile or attributed traditional artwork"
+    },
+    {
+      "path": "dividers/gold-line.svg",
+      "title": "Antique gold line and small diamond divider",
+      "source": "Original project-authored SVG decorative interpretation",
+      "license": "CC0-1.0",
+      "historical_status": "Contemporary decorative artwork; not an archaeological facsimile or attributed traditional artwork"
+    },
+    {
+      "path": "cartography/compass-rose.svg",
+      "title": "Antique eight-point cartographic compass rose",
+      "source": "Original project-authored SVG decorative interpretation",
+      "license": "CC0-1.0",
+      "historical_status": "Contemporary decorative artwork; not an archaeological facsimile or attributed traditional artwork"
+    },
+    {
+      "path": "cartography/river-decoration.svg",
+      "title": "Fine river and terrain cartographic ornament",
+      "source": "Original project-authored SVG decorative interpretation",
+      "license": "CC0-1.0",
+      "historical_status": "Contemporary decorative artwork; not an archaeological facsimile or attributed traditional artwork"
+    },
+    {
+      "path": "motifs/palm-leaf-manuscript.svg",
+      "title": "Palm-leaf manuscript decorative study",
+      "source": "Original project-authored SVG decorative interpretation",
+      "license": "CC0-1.0",
+      "historical_status": "Contemporary decorative artwork; not an archaeological facsimile or attributed traditional artwork"
+    },
+    {
+      "path": "architecture/monastic-linework.svg",
+      "title": "Interpretative monastic brick architecture line drawing",
+      "source": "Original project-authored SVG decorative interpretation",
+      "license": "CC0-1.0",
+      "historical_status": "Contemporary decorative artwork; not an archaeological facsimile or attributed traditional artwork"
+    },
+    {
+      "path": "architecture/carved-arch.svg",
+      "title": "Architectural arch and carving inspired line ornament",
+      "source": "Original project-authored SVG decorative interpretation",
+      "license": "CC0-1.0",
+      "historical_status": "Contemporary decorative artwork; not an archaeological facsimile or attributed traditional artwork"
+    },
+    {
+      "path": "motifs/coin-rosette.svg",
+      "title": "Decorative coin-inspired lotus rosette without inscription",
+      "source": "Original project-authored SVG decorative interpretation",
+      "license": "CC0-1.0",
+      "historical_status": "Contemporary decorative artwork; not an archaeological facsimile or attributed traditional artwork"
+    },
+    {
+      "path": "motifs/textile-border.svg",
+      "title": "Stitched textile-inspired ornamental border",
+      "source": "Original project-authored SVG decorative interpretation",
+      "license": "CC0-1.0",
+      "historical_status": "Contemporary decorative artwork; not an archaeological facsimile or attributed traditional artwork"
+    },
+    {
+      "path": "textures/parchment-grain.svg",
+      "title": "Subtle transparent paper grain texture",
+      "source": "Original project-authored SVG decorative interpretation",
+      "license": "CC0-1.0",
+      "historical_status": "Contemporary decorative artwork; not an archaeological facsimile or attributed traditional artwork"
+    },
+    {
+      "path": "textures/sandstone-hatch.svg",
+      "title": "Faint archaeological sandstone hatch texture",
+      "source": "Original project-authored SVG decorative interpretation",
+      "license": "CC0-1.0",
+      "historical_status": "Contemporary decorative artwork; not an archaeological facsimile or attributed traditional artwork"
+    },
+    {
+      "path": "motifs/manuscript-ornament.svg",
+      "title": "Interlaced manuscript divider",
+      "source": "Original project-authored SVG decorative interpretation",
+      "license": "CC0-1.0",
+      "historical_status": "Contemporary decorative artwork; not an archaeological facsimile or attributed traditional artwork",
+      "alias_of": "dividers/manuscript-divider.svg"
+    },
+    {
+      "path": "motifs/monastery-linework.svg",
+      "title": "Interpretative monastic brick architecture line drawing",
+      "source": "Original project-authored SVG decorative interpretation",
+      "license": "CC0-1.0",
+      "historical_status": "Contemporary decorative artwork; not an archaeological facsimile or attributed traditional artwork",
+      "alias_of": "architecture/monastic-linework.svg"
+    },
+    {
+      "path": "motifs/architecture-linework.svg",
+      "title": "Architectural arch and carving inspired line ornament",
+      "source": "Original project-authored SVG decorative interpretation",
+      "license": "CC0-1.0",
+      "historical_status": "Contemporary decorative artwork; not an archaeological facsimile or attributed traditional artwork",
+      "alias_of": "architecture/carved-arch.svg"
+    },
+    {
+      "path": "mithila/woman-with-lotus.webp",
+      "title": "Woman with lotus and a tree with birds",
+      "source": "Built-in imagegen tool; original generated contemporary Mithila-inspired illustration",
+      "license": "Project-generated asset; no claim of historical authenticity or attribution to a traditional artist",
+      "historical_status": "AI-generated decorative interpretation, not a museum artefact or an authenticated traditional artwork",
+      "transparent_background": true
+    },
+    {
+      "path": "motifs/parchment-mask.svg",
+      "title": "Irregular parchment illustration mask",
+      "source": "Original project-authored SVG",
+      "license": "CC0-1.0",
+      "historical_status": "Contemporary presentation graphic"
+    },
+    {
+      "path": "mithila/woman-with-lotus-240.webp",
+      "title": "Woman with lotus and a tree with birds (responsive 240px)",
+      "source": "Built-in imagegen tool; original generated contemporary Mithila-inspired illustration",
+      "license": "Project-generated asset; no claim of historical authenticity or attribution to a traditional artist",
+      "historical_status": "AI-generated decorative interpretation, not a museum artefact or an authenticated traditional artwork",
+      "transparent_background": true
+    },
+    {
+      "path": "mithila/woman-with-lotus-480.webp",
+      "title": "Woman with lotus and a tree with birds (responsive 480px)",
+      "source": "Built-in imagegen tool; original generated contemporary Mithila-inspired illustration",
+      "license": "Project-generated asset; no claim of historical authenticity or attribution to a traditional artist",
+      "historical_status": "AI-generated decorative interpretation, not a museum artefact or an authenticated traditional artwork",
+      "transparent_background": true
+    }
+  ],
+  "reference_sources": [
+    {
+      "title": "Bihar Museum object record: Didarganj Yakshi",
+      "url": "https://biharmuseum.in/didarganj-yakshi/"
+    },
+    {
+      "title": "Bihar Museum collection and gallery chronology",
+      "url": "https://www.biharmuseum.org/collection/"
+    },
+    {
+      "title": "Classical Art and Ancient India, Oxford Classical Art Research Centre",
+      "url": "https://www.carc.ox.ac.uk/XDB/DMS/Classical%20Art%20and%20Ancient%20India%20e-Book.pdf"
+    }
+  ],
+  "poster": {
+    "path": "/images/hero-video-poster.webp",
+    "source": "User-supplied public/video.mp4, frame at 4 seconds",
+    "rights": "Same rights as the supplied video"
+  }
+}

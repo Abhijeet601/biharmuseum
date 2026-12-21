@@ -31,6 +31,7 @@ export default function HeroVideo(){
       ref={videoRef}
       className="heritage-hero-video"
       src="/video.mp4"
+      poster="/images/hero-video-poster.webp"
       width="1280"
       height="720"
       autoPlay={!reducedMotion}

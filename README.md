@@ -17,7 +17,7 @@ The illustrated homepage, bilingual editorial and utility pages, infographic stu
 
 - Sticky mega menu, mobile menu, site search, breadcrumbs, related pages and complete footer
 - English/Hindi content and persistent language preference
-- Architectural photograph selector, GSAP scroll reveals and parallax, scroll-driven historical chapters, Framer Motion transitions and Lenis scrolling
+- GSAP scroll reveals and parallax, scroll-driven historical chapters and Framer Motion transitions. Wheel and touch scrolling stay native; route navigation resets position and browser Back restores it.
 - D3 period comparison, selectable history eras, three-generation Mauryan succession diagram
 - Interactive Bihar site locator and a Mauryan political-centre map on a local Natural Earth coastline
 - Collection title search, material filtering and bounded photographic zoom
@@ -98,3 +98,14 @@ The built-in imagegen tool generated `public/images/heritage-illustration.webp` 
 Visitor information and recent archive programme references were checked against the official museum site on 20 December 2026. Bodh Gaya source: https://whc.unesco.org/en/list/1056/.
 
 The site uses real components, SVG, CSS and separate illustration assets. Museum content review, photography permissions, human accessibility review and production infrastructure remain necessary. No surveyed floor plan, artefact scans, ticket processor or email provider was supplied; educational experiences and official service links are used where appropriate.
+## The Living Heritage Frame
+
+Reusable artwork components live in `src/components/heritage`, with the layered parchment, placement and responsive rules in `src/styles/heritage-artwork.css`. Route themes select restrained decorations appropriate to sculpture, archaeology, imperial history, learning, regional culture, architecture, research or visitor information. Mithila figure artwork is not reused as Manjusha or Sujani artwork.
+
+The video hero remains uncropped. A poster extracted from the supplied video replaces its initial black frame while playback is paused. The Yakshi signature feature now follows the heritage highlights, before the seven-chapter illustrated journey. The journey supports mouse dragging, native touch scrolling, keyboard navigation, chapter indicators and previous/next controls. Its broad history is explicitly distinguished from the museum gallery chronology.
+
+All purely decorative layers are hidden from assistive technology and cannot intercept pointer events. Clipping is limited to decorative layers, preserving menus and sticky content. Reduced motion disables decorative animation. Source/licence information and the image-generation prompt are recorded in `public/assets/heritage/manifest.json` and `public/assets/heritage/PROVENANCE.md`.
+
+Native wheel/touch scrolling replaces the competing smooth-scroll engines. Route changes reset instantly, hash links respect the header, browser Back restores the previous position, and the mobile drawer restores its old position only when staying on the same route. Header controls have stable hit areas and the header no longer changes height during a tap.
+
+`npm test` includes the new interaction and artwork regressions. `node scripts/check-heritage-frame.mjs` captures the homepage/timeline at 1664, 1280, 1024, 768 and 390 pixels, plus representative inner-page screenshots under `artifacts/`.
