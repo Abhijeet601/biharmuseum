@@ -1,3 +1,4 @@
+import ResponsiveImage from '../media/ResponsiveImage';
 import {useRef,useState} from 'react';
 import {Link} from 'react-router-dom';
 import {ChevronLeft,ChevronRight,ArrowRight} from 'lucide-react';
@@ -73,7 +74,7 @@ export default function IllustratedJourney(){
         <div className="journey-viewport">
           <div className={`journey-track ${dragging?'is-dragging':''}`} ref={track} onKeyDown={keyboard} onPointerDown={pointerDown} onPointerMove={pointerMove} onPointerUp={pointerUp} onPointerCancel={pointerUp} onScroll={updateActive} onClickCapture={event=>{if(suppressClick.current){event.preventDefault();event.stopPropagation();suppressClick.current=false;}}} aria-label={t('Historical chapters. Swipe, drag or use arrow keys.','ऐतिहासिक अध्याय। स्वाइप, ड्रैग या तीर कुंजियाँ प्रयोग करें।')}>
             {journeyChapters.map((chapter,i)=><Link className={`journey-card ${active===i?'is-active':''}`} key={chapter.id} to={'/'+chapter.id} draggable="false" onDragStart={event=>event.preventDefault()} onFocus={()=>setActive(i)}>
-              <div className="era-illustration" aria-hidden="true" style={chapter.motif?{backgroundImage:`url(/assets/heritage/motifs/${chapter.motif}.svg)`,backgroundSize:'85% auto',backgroundPosition:'center',backgroundColor:'#eee0c1'}:{backgroundImage:'url(/images/timeline-vignettes.webp)',backgroundPosition:`${chapter.art*25}% center`}}/>
+              <div className="era-illustration" aria-hidden="true" style={chapter.motif?{backgroundImage:`url(/assets/heritage/motifs/${chapter.motif}.svg)`,backgroundSize:'85% auto',backgroundPosition:'center',backgroundColor:'#eee0c1'}:{backgroundImage:'url(/images/timeline-vignettes.webp)',backgroundPosition:`${chapter.art*25}% center`}}><ResponsiveImage className="journey-full-illustration" src={chapter.motif?`/assets/heritage/motifs/${chapter.motif}.svg`:`/images/timeline/${chapter.id}.webp`} alt="" sizes="(max-width: 767px) 72vw, 1px"/></div>
               <h3>{t(chapter.en,chapter.hi)}</h3><span className="journey-date">{t(chapter.date,chapter.dhi)}</span><span className="era-thread"/>
               <p>{t(chapter.sub,chapter.shi)}</p>
             </Link>)}

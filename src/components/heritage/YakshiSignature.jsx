@@ -1,3 +1,4 @@
+import ResponsiveImage from '../media/ResponsiveImage';
 import {Link} from 'react-router-dom';
 import {ArrowRight,ArrowUpRight} from 'lucide-react';
 import {useLanguage} from '../../context';
@@ -18,7 +19,7 @@ export default function YakshiSignature(){
   const {t}=useLanguage();
   return <HeritageFrame as="section" variant="sculpture" className="yakshi-signature" artwork={[["lotus","bottom-left"],["corner","top-right"]]}>
     <div className="yakshi-layout" id="yakshi-masterpiece">
-      <figure className="yakshi-portrait"><img src="/images/yakshi.webp" width="600" height="800" loading="lazy" alt={t('The actual Didarganj Yakshi, photographed at Bihar Museum','बिहार संग्रहालय की दीदारगंज यक्षी की वास्तविक तस्वीर')}/><figcaption>{t('PHOTOGRAPH · BIHAR MUSEUM','तस्वीर · बिहार संग्रहालय')}</figcaption></figure>
+      <figure className="yakshi-portrait"><ResponsiveImage src="/images/yakshi.webp" width="1397" height="2100" loading="lazy" alt={t('The actual Didarganj Yakshi, photographed at Bihar Museum','बिहार संग्रहालय की दीदारगंज यक्षी की वास्तविक तस्वीर')}/><figcaption>{t('PHOTOGRAPH · BIHAR MUSEUM','तस्वीर · बिहार संग्रहालय')}</figcaption></figure>
       <div className="yakshi-copy">
         <p className="atlas-kicker">{t('THE MASTERPIECE OF BIHAR MUSEUM','बिहार संग्रहालय की उत्कृष्ट कृति')}</p>
         <h2>{t('Didarganj Yakshi','दीदारगंज यक्षी')}</h2>

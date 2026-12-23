@@ -27,3 +27,5 @@ createRoot(document.getElementById('root')).render(<BrowserRouter><App/></Browse
 import './heritage.css';
 
 import './styles/heritage-artwork.css';
+
+import './styles/responsive-images.css';

@@ -1,0 +1,314 @@
+{
+  "/images/architecture.webp": {
+    "width": 1800,
+    "height": 671,
+    "sources": [
+      {
+        "src": "/images/responsive/architecture-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/images/responsive/architecture-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/images/architecture.webp",
+        "width": 1800
+      }
+    ]
+  },
+  "/images/books.webp": {
+    "width": 1172,
+    "height": 1400,
+    "sources": [
+      {
+        "src": "/images/responsive/books-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/images/responsive/books-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/images/books.webp",
+        "width": 1172
+      }
+    ]
+  },
+  "/images/children.webp": {
+    "width": 1708,
+    "height": 1071,
+    "sources": [
+      {
+        "src": "/images/responsive/children-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/images/responsive/children-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/images/children.webp",
+        "width": 1708
+      }
+    ]
+  },
+  "/images/courtyard.webp": {
+    "width": 1800,
+    "height": 1182,
+    "sources": [
+      {
+        "src": "/images/responsive/courtyard-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/images/responsive/courtyard-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/images/courtyard.webp",
+        "width": 1800
+      }
+    ]
+  },
+  "/images/culture.webp": {
+    "width": 1640,
+    "height": 1080,
+    "sources": [
+      {
+        "src": "/images/responsive/culture-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/images/responsive/culture-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/images/culture.webp",
+        "width": 1640
+      }
+    ]
+  },
+  "/images/gallery.webp": {
+    "width": 1800,
+    "height": 1127,
+    "sources": [
+      {
+        "src": "/images/responsive/gallery-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/images/responsive/gallery-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/images/gallery.webp",
+        "width": 1800
+      }
+    ]
+  },
+  "/images/heritage-illustration.webp": {
+    "width": 1536,
+    "height": 1024,
+    "sources": [
+      {
+        "src": "/images/responsive/heritage-illustration-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/images/responsive/heritage-illustration-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/images/heritage-illustration.webp",
+        "width": 1536
+      }
+    ]
+  },
+  "/images/hero-poster.webp": {
+    "width": 1280,
+    "height": 720,
+    "sources": [
+      {
+        "src": "/images/responsive/hero-poster-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/images/responsive/hero-poster-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/images/hero-poster.webp",
+        "width": 1280
+      }
+    ]
+  },
+  "/images/hero-video-poster.webp": {
+    "width": 1280,
+    "height": 720,
+    "sources": [
+      {
+        "src": "/images/responsive/hero-video-poster-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/images/responsive/hero-video-poster-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/images/hero-video-poster.webp",
+        "width": 1280
+      }
+    ]
+  },
+  "/images/object1.webp": {
+    "width": 1800,
+    "height": 890,
+    "sources": [
+      {
+        "src": "/images/responsive/object1-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/images/responsive/object1-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/images/object1.webp",
+        "width": 1800
+      }
+    ]
+  },
+  "/images/object2.webp": {
+    "width": 1800,
+    "height": 889,
+    "sources": [
+      {
+        "src": "/images/responsive/object2-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/images/responsive/object2-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/images/object2.webp",
+        "width": 1800
+      }
+    ]
+  },
+  "/images/object3.webp": {
+    "width": 1800,
+    "height": 889,
+    "sources": [
+      {
+        "src": "/images/responsive/object3-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/images/responsive/object3-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/images/object3.webp",
+        "width": 1800
+      }
+    ]
+  },
+  "/images/regional.webp": {
+    "width": 1800,
+    "height": 866,
+    "sources": [
+      {
+        "src": "/images/responsive/regional-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/images/responsive/regional-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/images/regional.webp",
+        "width": 1800
+      }
+    ]
+  },
+  "/images/timeline-vignettes.webp": {
+    "width": 2172,
+    "height": 724,
+    "sources": [
+      {
+        "src": "/images/timeline-vignettes.webp",
+        "width": 2172
+      }
+    ]
+  },
+  "/images/yakshi.webp": {
+    "width": 1397,
+    "height": 2100,
+    "sources": [
+      {
+        "src": "/images/responsive/yakshi-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/images/responsive/yakshi-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/images/yakshi.webp",
+        "width": 1397
+      }
+    ]
+  },
+  "/images/timeline/ancient.webp": {
+    "width": 434,
+    "height": 724,
+    "sources": [
+      {
+        "src": "/images/timeline/ancient.webp",
+        "width": 434
+      }
+    ]
+  },
+  "/images/timeline/magadha.webp": {
+    "width": 435,
+    "height": 724,
+    "sources": [
+      {
+        "src": "/images/timeline/magadha.webp",
+        "width": 435
+      }
+    ]
+  },
+  "/images/timeline/mauryan.webp": {
+    "width": 434,
+    "height": 724,
+    "sources": [
+      {
+        "src": "/images/timeline/mauryan.webp",
+        "width": 434
+      }
+    ]
+  },
+  "/images/timeline/gupta.webp": {
+    "width": 435,
+    "height": 724,
+    "sources": [
+      {
+        "src": "/images/timeline/gupta.webp",
+        "width": 435
+      }
+    ]
+  },
+  "/images/timeline/pala.webp": {
+    "width": 434,
+    "height": 724,
+    "sources": [
+      {
+        "src": "/images/timeline/pala.webp",
+        "width": 434
+      }
+    ]
+  }
+}

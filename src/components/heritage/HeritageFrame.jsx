@@ -54,6 +54,7 @@ export function HeritageFrame({children,variant='default',className='',as:Elemen
     <div className="heritage-decoration-layer" aria-hidden="true">
       {decorations.map(([motif,position],i)=><HeritageSideArt key={motif+position+i} variant={motif} position={position}/>)}
     </div>
+    {decorations.some(([motif])=>motif==='mithila')&&<div className="heritage-mobile-artwork" aria-hidden="true"><HeritageSideArt variant="mithila" position="mobile-flow" animate={false}/></div>}
     <div className={`heritage-frame-content ${contentClassName}`}>{children}</div>
   </Element>;
 }
